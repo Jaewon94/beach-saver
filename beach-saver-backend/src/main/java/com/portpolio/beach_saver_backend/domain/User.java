@@ -22,7 +22,7 @@ import lombok.NoArgsConstructor;
 
 /** 사용자 */
 @Entity
-@Table(name = "user")
+@Table(name = "`user`")
 @Getter
 @NoArgsConstructor
 @AllArgsConstructor

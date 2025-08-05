@@ -81,6 +81,7 @@ dependencies {
 	testImplementation 'org.springframework.boot:spring-boot-starter-test' // 테스트 기본
 	testImplementation 'org.springframework.security:spring-security-test' // 시큐리티 테스트
 	testRuntimeOnly 'org.junit.platform:junit-platform-launcher' // JUnit 플랫폼 런처(런타임)
+	testRuntimeOnly 'com.h2database:h2' // H2 인메모리 데이터베이스(테스트용)
 
 	// =========================
 	// 문서화
