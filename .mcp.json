@@ -2,22 +2,32 @@
   "mcpServers": {
     "sequential-thinking": {
       "command": "npx",
-      "args": [
-        "-y",
-        "@modelcontextprotocol/server-sequential-thinking"
-      ],
-      "description": "복잡한 다단계 추론 및 분석을 위한 MCP 서버"
+      "args": ["-y", "@modelcontextprotocol/server-sequential-thinking"],
+      "description": "복잡한 다단계 추론 및 분석을 위한 MCP 서버",
+      "beach_saver_usage": [
+        "해양 폐기물 수거 워크플로우 분석 (조사→청소→수거→처리)",
+        "사용자 역할별 권한 체계 설계 (현장작업자→관리자→시스템관리자)",
+        "GPS 기반 위치 추적 및 경로 최적화 알고리즘 설계",
+        "실시간 알림 시스템의 우선순위 및 전파 로직 설계",
+        "이미지 처리 및 AI 기반 폐기물 분류 시스템 설계",
+        "데이터 마이그레이션 및 스키마 변경 영향도 분석"
+      ]
     },
     "github": {
       "command": "npx",
-      "args": [
-        "-y",
-        "@modelcontextprotocol/server-github"
-      ],
+      "args": ["-y", "@modelcontextprotocol/server-github"],
       "env": {
         "GITHUB_PERSONAL_ACCESS_TOKEN": "${GITHUB_PERSONAL_ACCESS_TOKEN}"
       },
-      "description": "GitHub 리포지토리 관리 및 코드 협업"
+      "description": "GitHub 리포지토리 관리 및 코드 협업",
+      "beach_saver_usage": [
+        "API 엔드포인트별 브랜치 관리 (feat/user-auth, feat/beach-report)",
+        "코드 리뷰 및 품질 관리 (Spring Boot 3.5.0 베스트 프랙티스)",
+        "이슈 트래킹 및 버그 리포트 관리",
+        "릴리스 노트 자동 생성 및 버전 관리",
+        "팀 협업 워크플로우 최적화",
+        "보안 취약점 스캔 및 의존성 업데이트 관리"
+      ]
     },
     "filesystem": {
       "command": "npx",
@@ -26,48 +36,61 @@
         "@modelcontextprotocol/server-filesystem",
         "/Users/jaewon/portfolio/beach-saver"
       ],
-      "description": "프로젝트 파일 시스템 접근"
+      "description": "프로젝트 파일 시스템 접근",
+      "beach_saver_usage": [
+        "Spring Boot 컨트롤러 및 서비스 클래스 자동 생성",
+        "JPA 엔티티 및 리포지토리 코드 생성",
+        "API 명세서 기반 DTO 클래스 생성",
+        "테스트 코드 템플릿 생성 및 관리",
+        "설정 파일 (application.yml, Dockerfile) 관리",
+        "프론트엔드 컴포넌트 및 페이지 생성"
+      ]
     },
     "brave-search": {
       "command": "npx",
-      "args": [
-        "-y",
-        "@modelcontextprotocol/server-brave-search"
-      ],
+      "args": ["-y", "@modelcontextprotocol/server-brave-search"],
       "env": {
         "BRAVE_API_KEY": "${BRAVE_API_KEY}"
       },
-      "description": "기술 문서 및 최신 정보 검색"
-    },
-    "puppeteer": {
-      "command": "npx",
-      "args": [
-        "-y",
-        "@modelcontextprotocol/server-puppeteer"
-      ],
-      "description": "브라우저 자동화 및 E2E 테스트"
+      "description": "기술 문서 및 최신 정보 검색",
+      "beach_saver_usage": [
+        "Spring Boot 3.5.0 최신 기능 및 베스트 프랙티스 검색",
+        "JWT 인증 및 Spring Security 최신 구현 방법 검색",
+        "GPS 기반 위치 서비스 및 지도 API 통합 방법 검색",
+        "실시간 알림 시스템 (WebSocket, SSE) 구현 가이드 검색",
+        "이미지 업로드 및 AI 기반 분류 시스템 기술 검색",
+        "해양 환경 관련 API 및 데이터 소스 검색"
+      ]
     },
     "docker-mcp": {
       "command": "uvx",
-      "args": [
-        "docker-mcp"
-      ],
-      "description": "Docker 컨테이너 관리 (MySQL, Redis 등)"
+      "args": ["docker-mcp"],
+      "description": "Docker 컨테이너 관리 (MySQL, Redis 등)",
+      "beach_saver_usage": [
+        "MySQL 8.0 데이터베이스 컨테이너 관리 및 데이터 백업",
+        "Redis 캐시 서버 관리 및 세션 저장소 설정",
+        "개발/스테이징/프로덕션 환경별 컨테이너 구성",
+        "Spring Boot 애플리케이션 컨테이너화 및 배포",
+        "데이터베이스 마이그레이션 및 스키마 변경 관리",
+        "컨테이너 로그 모니터링 및 성능 최적화"
+      ]
     },
     "upstash-context-7-mcp": {
       "command": "npx",
-      "args": [
-        "-y",
-        "@upstash/context7-mcp@latest"
-      ],
-      "description": "라이브러리 문서 및 컨텍스트 검색"
+      "args": ["-y", "@upstash/context7-mcp@latest"],
+      "description": "라이브러리 문서 및 컨텍스트 검색",
+      "beach_saver_usage": [
+        "Spring Boot 3.5.0 공식 문서 및 API 레퍼런스 검색",
+        "Spring Security 및 JWT 관련 문서 검색",
+        "JPA/Hibernate 쿼리 최적화 및 성능 튜닝 가이드",
+        "QueryDSL 동적 쿼리 작성 방법 및 베스트 프랙티스",
+        "Flyway 데이터베이스 마이그레이션 문서 검색",
+        "SpringDoc OpenAPI 3.0 스웨거 설정 가이드"
+      ]
     },
     "notion": {
       "command": "npx",
-      "args": [
-        "-y",
-        "@notionhq/notion-mcp-server"
-      ],
+      "args": ["-y", "@notionhq/notion-mcp-server"],
       "env": {
         "NOTION_TOKEN": "${NOTION_TOKEN}",
         "OPENAPI_MCP_HEADERS": "{\"Authorization\": \"Bearer ${NOTION_TOKEN}\", \"Notion-Version\": \"2022-06-28\"}"
@@ -93,10 +116,7 @@
     "playwright": {
       "type": "stdio",
       "command": "npx",
-      "args": [
-        "-y",
-        "@playwright/mcp@latest"
-      ],
+      "args": ["-y", "@playwright/mcp@latest"],
       "env": {},
       "description": "브라우저 자동화, E2E 테스트, 시각적 회귀 테스트",
       "usage": {
@@ -110,7 +130,7 @@
       },
       "beach_saver_scenarios": [
         "현장 작업자 모바일 앱 UI 테스트",
-        "관리자 대시보드 반응형 테스트", 
+        "관리자 대시보드 반응형 테스트",
         "보고서 작성→승인→수거 완료 워크플로우 E2E 테스트",
         "역할별 권한 접근 제어 테스트",
         "GPS 기반 위치 입력 시뮬레이션",
@@ -120,10 +140,7 @@
     },
     "memory": {
       "command": "npx",
-      "args": [
-        "-y",
-        "@modelcontextprotocol/server-memory"
-      ],
+      "args": ["-y", "@modelcontextprotocol/server-memory"],
       "env": {
         "MEMORY_FILE_PATH": "./beach-saver-memory.json"
       },
